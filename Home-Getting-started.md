@@ -43,3 +43,9 @@ app1 is built in Pascal and C#, and we have to use its own tool.
    # brew
    $ brew install fpc (you may need sudo)
    ```
+* C# <br>
+   Install .NET SDK [here](https://dotnet.microsoft.com/download), then open a Terminal window, **cd** to the cloned project folder and type:
+   ```
+   dotnet run
+   ```
+   .NET will compile and run app1 shortly. This way also available on Windows, macOS and Linux.
