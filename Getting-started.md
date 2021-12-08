@@ -10,20 +10,20 @@ So, let's start by building app1.
 ## Compile
 app1 is built in Pascal and C#, and we have to use its own tool.
 * In Pascal:
-  - Option 1: Install Free Pascal IDE (FP):
+  - Option 1: Install Free Pascal IDE (FP): <br>
     This is the easiest way to build app1 with Free Pascal IDE- yeah - you don't need to type any command here (or yes if you want:). <br>
     After installed FP, open it and open the file by press F3 -> use ../ (go to the parent directory of the current one) and find to your wanted directory. Or, just find your file in the file manager, double click on app1*.pas (not the utils one!), and select open Free Pascal if there are any select-app prompt. Then, press F9 to compile, or Ctrl + F9 to compile and run.
     You can choose this option in Windows, Linux and macOS.
-  - Option 2: Use fpc
+  - Option 2: Use fpc<br>
     fpc (free pascal compiler) comes with FP and it's used for compile Pascal program. If you don't like to compile app1 just with a key, or you want to see the debug log (this application has nothing to see:)), do the following (don't type or copy >) :
    ```
    > fpc [app1].pas
    ```
    Replace [app1] with any file name you want to compile. The needed output will be a executable file (.exe in windows), .ppu (unit library).<br>
    Any question, or errors you have should be answered in other page.<br>
-   This way also available in Windows, Linux and macOS.<br><br>
+   This way also available in Windows, Linux and macOS.<br>
 
-   You may want to check out how to install fpc with out installing FP.<br>
+ - You may want to check out how to install fpc with out installing FP.<br>
    * Linux
    Based on your distribution package manager, try to install fpc by one of these commands (don't type or copy $):
    ```
