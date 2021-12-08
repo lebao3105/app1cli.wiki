@@ -1,0 +1,21 @@
+## Compile app1 in Linux
+app1 can be compiled by Free Pascal IDE or fpc command-line tool - which is included with FP by default. <br>
+If you don't want to loss more your disk space by install FP and you're in Linux, you can check out these command below.<br>
+Depending on your package manager on your distribution, run the corresponding command on your preferred Terminal. This may require administrator permission.<br> 
+Now, in your new Terminal window (or tab), try one of the following commands:
+* apt-based distros (Ubuntu, Debian, Linux Mint...):
+```
+$ sudo apt update && sudo apt install fpc -y
+```
+* dnf-based distros (Fedora, Red Hat, Centos...):
+```
+$ sudo dnf update && sudo dnf install fpc -y
+```
+* zypper (openSUSE):
+```
+$ sudo zypper refresh && sudo zypper in fpc
+```
+* pacman (Arch Linux):
+```
+$ sudo pacman -Syu fpc
+```
