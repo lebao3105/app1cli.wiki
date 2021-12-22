@@ -35,5 +35,11 @@ end. // end of the file
 ```
 I use procedures in this Unit. Procedures are subprograms that, instead of returning a single value, allow to obtain a group of results. (From TutorialsPoint). Both **functions** and **procedures** are used to do some work that we use it many times.<br>
 Now we will see how many functions are included in this time.<br>
-    * help()
+ ## help() 
        The first function we have is help(). It's used to show the help box ☒ for app1 (the same as 3.Infomation) 
+ ## text*() 
+       The second function is test{colorname}{ln or not}(). Replace {colorname} with green or red. What can this function do?<br>
+       Well, try replace {colorname}, and we have:
+       1. textgreen() : Write green characters
+       2. textred() : Write red characters 
+       Include ln after the {colorname} to move the cursor to the next line.
