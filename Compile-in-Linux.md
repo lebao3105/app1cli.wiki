@@ -36,3 +36,8 @@ Make it executable with chmod now:
 $ chmod +x ./*the output that you think is the program*
 ```
 Then try again. 
+## C#
+Download .NET SDK, go to the C# directory from the root project folder then use this command:
+```
+dotnet run
+```
