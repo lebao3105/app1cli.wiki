@@ -5,9 +5,9 @@ If you want to install FPC (Free Pascal Compiler) without installing FP, make su
 In Terminal, choose a command below to proceed. You may need to enter your password.
 ```
 # macports
-$ sudo port selfupdate && sudo port install fpc
+% sudo port selfupdate && sudo port install fpc
 # brew
-$ sudo brew update && sudo brew install fpc
+% sudo brew update && sudo brew install fpc
 ```
 
 ## Compile app1
@@ -15,11 +15,23 @@ Still in Terminal, "cd" to Pascal from the project folder, then type:
 ```
 $ fpc [filename, replace this].pas
 ```
-If the Terminal says "fpc not found", make sure that you have set the $PATH variable correctly, restart your mac and open a new Terminal window.<br>
+If the Terminal says "fpc not found", make sure that you have set the $PATH variable correctly, or open a new Terminal window.
+
+On version 1.0.28 above, replace ```lang_en``` and ```lang_vi`` to each other on the following files:
+* app1[version if have].pas
+* app1_utils.pas
+* maths.pas
+to set the application language.
+
 Make the output (the file that don't have any file extension) executable then run it.
 
 ## C#
 If you want to use the C# version, install .NET SDK, then cd to C# folder in the cloned repository, and type 
 ```
-$ dotnet run
+% dotnet run
 ``` 
+
+To build:
+```
+% dotnet build
+```
